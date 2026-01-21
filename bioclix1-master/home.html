@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- PAGE TITLE HERE -->
+    <title>Home</title>
+    <!-- META -->
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="keywords" content="" />
+    <meta name="author" content="" />
+    <meta name="description" content="" />
+    <!-- MOBILE SPECIFIC -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+       <!-- FAVICONS ICON -->
+    <link rel="icon" href="images/favicon.html" type="image/x-icon" />
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png" />
+    <!-- BOOTSTRAP STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <!-- FONTAWESOME STYLE SHEET -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="css/fontawesome/css/font-awesome.min.css"
+    />
+    <!-- OWL CAROUSEL STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
+    <!-- BOOTSTRAP SLECT BOX STYLE SHEET  -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="css/bootstrap-select.min.css"
+    />
+    <!-- MAGNIFIC POPUP STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/magnific-popup.min.css" />
+    <!-- LOADER STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/loader.min.css" />
+    <!-- MAIN STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <!-- FLATICON STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/flaticon.min.css" />
+    <!-- THEME COLOR CHANGE STYLE SHEET -->
+    <link
+      rel="stylesheet"
+      class="skin"
+      type="text/css"
+      href="css/skin/skin-1.css"
+    />
+    <!-- SIDE SWITCHER STYLE SHEET -->
+    <link rel="stylesheet" type="text/css" href="css/switcher.css" />
+    <!-- REVOLUTION SLIDER CSS -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="plugins/revolution/revolution/css/settings.css"
+    />
+    <!-- REVOLUTION NAVIGATION STYLE -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="plugins/revolution/revolution/css/navigation.css"
+    />
+    <!-- GOOGLE FONTS -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Teko:300,400,500,600,700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:400,500,700,900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/custom.css">
+  
+  <!-- Swiper JS & CSS -->
+<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>
+function toggleDropdown(e) {
+  e.preventDefault();
+  // Close other dropdowns
+  document.querySelectorAll('.dropdown').forEach(el => {
+    if (el !== e.target.parentElement) {
+      el.classList.remove('active');
+    }
+  });
+  // Toggle current
+  e.target.parentElement.classList.toggle('active');
+}
+</script>
+  <style>
+    /* Desktop: Hide mobile dropdown, show desktop dropdown */
+    .mobile-dropdown {
+      display: none;
+    }
+    .desktop-dropdown {
+      display: block;
+    }
+
+    /* Mobile Only Styles */
+    @media (max-width: 768px) {
+      /* Hide desktop dropdown on mobile */
+      .desktop-dropdown {
+        display: none !important;
+      }
+
+      /* Show mobile dropdown on mobile */
+      .mobile-dropdown {
+        display: block;
+        width: 100%;
+      }
+
+      .dropdown-checkbox {
+        display: none !important;
+        visibility: hidden;
+        opacity: 0;
+        position: absolute;
+        pointer-events: none;
+      }
+
+      .dropdown-trigger {
+        display: block;
+        padding: 16px 15px;
+        font-size: 16px;
+        font-weight: 500;
+        color: #333;
+        cursor: pointer;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+      }
+
+      .dropdown-trigger:hover {
+        background-color: rgba(46, 139, 87, 0.1);
+        color: #2e8b57;
+      }
+
+      .dropdown-trigger .arrow {
+        transition: transform 0.3s ease;
+        display: inline-block;
+      }
+
+      .dropdown-content {
+        display: none;
+        flex-direction: column;
+        background: #f5f5f5;
+        border-radius: 10px;
+        margin: 5px 0;
+        padding: 10px;
+        max-height: 300px;
+        overflow-y: auto;
+      }
+
+      .dropdown-content a {
+        padding: 12px 15px;
+        color: #333 !important;
+        font-size: 14px;
+        border-bottom: 1px solid #e0e0e0;
+        display: block;
+        margin: 0 !important;
+      }
+
+      .dropdown-content a:last-child {
+        border-bottom: none;
+      }
+
+      .dropdown-content a:hover {
+        background-color: rgba(46, 139, 87, 0.1);
+        color: #2e8b57 !important;
+      }
+
+      /* When checkbox is checked, show dropdown */
+      .dropdown-checkbox:checked + .dropdown-trigger .arrow {
+        transform: rotate(180deg);
+      }
+
+      .dropdown-checkbox:checked ~ .dropdown-content {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+    <div class="page-wraper">
+      <!-- HEADER START -->
+
+  <!-- Top Accent Bar -->
+  <div class="header-top-bar"></div>
+  <!-- Header -->
+<header class="site-header">
+  <div class="container header-container">
+      
+        <div class="logo">
+  <a href="index.html">
+    <img src="./logo.png" alt="Bioclix Logo">
+  </a>
+</div>
+    <!-- Hidden checkbox for toggle -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" hidden>
+
+    <!-- Animated Hamburger Menu Button -->
+    <label for="menu-toggle" class="menu-btn" aria-label="Open menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </label>
+
+    <!-- Mobile Overlay -->
+    <div class="nav-overlay" onclick="document.getElementById('menu-toggle').checked = false;"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <!-- Mobile Menu Header with Logo -->
+      <div class="mobile-menu-header">
+        <img src="./logo.png" alt="Bioclix Logo" />
+      </div>
+
+      <a href="home.html" class="active">Home</a>
+      <a href="about.html">About Us</a>
+
+      <!-- Desktop Dropdown (hidden on mobile) -->
+      <li class="dropdown desktop-dropdown">
+        <a href="#">Our Products ▾</a>
+        <div class="dropdown-menu">
+          <div class="dropdown-column">
+            <a href="bio-eggmin.html">Bio-Eggmin</a>
+            <a href="bio-mitraz.html">Bio-Mitraz</a>
+            <a href="calcitron.html">Calcitron Advance</a>
+            <a href="gut-o-clix.html">Gut-O-Clix</a>
+            <a href="toxyclix-plus.html">Toxyclix-Plus</a>
+            <a href="biorid-pfs.html">Biorid-PFS</a>
+            <a href="bio-vital.html">Bio-Vital</a>
+          </div>
+          <div class="dropdown-column">
+            <a href="bio-zigtox.html">Bio-Zigtox</a>
+            <a href="bio-vit-e.html">Bio VIT E</a>
+            <a href="bio-tymogard.html">Bio Tymogard</a>
+            <a href="bio-vit-a.html">Bio VIT A</a>
+            <a href="bio-tylon-10.html">Bio TYLON 10</a>
+            <a href="bio-pro-up.html">BIO Pro UP</a>
+            <a href="bio-fe-puls.html">Bio Fe Puls</a>
+          </div>
+        </div>
+      </li>
+
+      <!-- Mobile Dropdown with Checkbox (hidden on desktop) -->
+      <div class="mobile-dropdown">
+<input type="checkbox" id="products-dropdown" class="dropdown-checkbox" style="display: none;">
+        <label for="products-dropdown" class="dropdown-trigger">Our Products <span class="arrow">▾</span></label>
+        <div class="dropdown-content">
+          <a href="bio-eggmin.html">Bio-Eggmin</a>
+          <a href="bio-mitraz.html">Bio-Mitraz</a>
+          <a href="calcitron.html">Calcitron Advance</a>
+          <a href="gut-o-clix.html">Gut-O-Clix</a>
+          <a href="toxyclix-plus.html">Toxyclix-Plus</a>
+          <a href="biorid-pfs.html">Biorid-PFS</a>
+          <a href="bio-vital.html">Bio-Vital</a>
+          <a href="bio-zigtox.html">Bio-Zigtox</a>
+          <a href="bio-vit-e.html">Bio VIT E</a>
+          <a href="bio-tymogard.html">Bio Tymogard</a>
+          <a href="bio-vit-a.html">Bio VIT A</a>
+          <a href="bio-tylon-10.html">Bio TYLON 10</a>
+          <a href="bio-pro-up.html">BIO Pro UP</a>
+          <a href="bio-fe-puls.html">Bio Fe Puls</a>
+        </div>
+      </div>
+
+      <a href="contact.html" class="nav-cta" onclick="document.getElementById('menu-toggle').checked = false;">Contact Us</a>
+    </nav>
+
+
+  </div>
+</header>
+      <!-- HEADER END -->
+
+
+
+<!-- Enhanced Hero Section -->
+<section class="hero-enhanced">
+  <!-- Decorative Shapes -->
+  <div class="hero-shape hero-shape-1"></div>
+  <div class="hero-shape hero-shape-2"></div>
+  <div class="hero-shape hero-shape-3"></div>
+
+  <div class="hero-wrapper">
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Trusted Since 2011</span>
+      </div>
+
+      <h1 class="hero-title-enhanced">Your Health,<br><span>Our Priority</span></h1>
+
+      <p class="hero-subtitle">
+        <strong>Bioclix Pharma</strong> – Delivering high-quality pharmaceutical solutions with a commitment to excellence, affordability, and innovation.
+      </p>
+
+      <div class="hero-buttons-enhanced">
+        <a href="bio-eggmin.html" class="hero-btn-primary">
+          Explore Products <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="contact.html" class="hero-btn-secondary">
+          <i class="fas fa-phone-alt"></i> Contact Us
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="stat-number">13+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Products</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Media -->
+    <div class="hero-media">
+      <div class="hero-video-container">
+        <video autoplay muted loop playsinline>
+          <source src="./images/hen video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <!-- Floating Cards -->
+      <div class="hero-floating-card card-1">
+        <div class="card-icon">
+          <i class="fas fa-certificate"></i>
+        </div>
+        <div class="card-text">
+          <h4>WHO GMP Certified</h4>
+          <p>Quality Assured</p>
+        </div>
+      </div>
+
+      <div class="hero-floating-card card-2">
+        <div class="card-icon">
+          <i class="fas fa-truck"></i>
+        </div>
+        <div class="card-text">
+          <h4>PAN India Delivery</h4>
+          <p>Fast & Reliable</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ticker-enhanced">
+  <div class="ticker-track">
+    <div class="ticker-content">
+      <span>Bio-Eggmin – Multivitamin Formula</span>
+      <span>Biovit-M – Energy & Wellness</span>
+      <span>Bioferol-XT – Iron & Folic Acid</span>
+      <span>Biorid-PFS – Fast Pain Relief</span>
+      <span>Biozyme – Digestive Enzyme</span>
+      <span>BioLiv – Liver Tonic</span>
+      <span>Bio-Eggmin – Multivitamin Formula</span>
+      <span>Biovit-M – Energy & Wellness</span>
+      <span>Bioferol-XT – Iron & Folic Acid</span>
+      <span>Biorid-PFS – Fast Pain Relief</span>
+      <span>Biozyme – Digestive Enzyme</span>
+      <span>BioLiv – Liver Tonic</span>
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced About Section -->
+<section class="about-section-enhanced">
+  <div class="about-wrapper">
+
+    <!-- About Content -->
+    <div class="about-content">
+      <div class="about-badge">
+        <i class="fas fa-star"></i> Since 2011
+      </div>
+
+      <h2 class="about-title">About <span>Bioclix Pharma</span></h2>
+
+      <p class="about-description">
+        <strong>Bioclix Pharma</strong> is a reputable pharmaceutical company dedicated to the development and distribution of high-quality medicines. We focus on affordable, innovative solutions that improve the quality of life for patients across various therapeutic areas. With a commitment to excellence, we strive to bridge the gap between advanced healthcare solutions and accessibility.
+      </p>
+
+      <div class="about-features">
+        <div class="about-feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <div class="feature-text">
+            <h4>30+ Years Combined Experience</h4>
+            <p>Expert team with decades of pharmaceutical expertise</p>
+          </div>
+        </div>
+
+        <div class="about-feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <div class="feature-text">
+            <h4>WHO GMP Certified Facility</h4>
+            <p>International quality standards compliance</p>
+          </div>
+        </div>
+
+        <div class="about-feature-item">
+          <div class="feature-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <div class="feature-text">
+            <h4>PAN India Distribution</h4>
+            <p>Nationwide network for seamless delivery</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="about.html" class="about-cta">
+        Learn More About Us <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+
+    <!-- About Images -->
+    <div class="about-images">
+      <div class="about-img-grid">
+        <div class="about-img-item">
+          <img src="./images/a1.jpg" alt="Bioclix Pharma Facility" />
+        </div>
+        <div class="about-img-item">
+          <img src="./images/a2.jpg" alt="Quality Control" />
+        </div>
+        <div class="about-img-item">
+          <img src="./images/a3.jpg" alt="Research Team" />
+        </div>
+        <div class="about-img-item">
+          <img src="./images/a4.jpg" alt="Products" />
+        </div>
+      </div>
+
+      <div class="experience-badge">
+        <span class="number">13+</span>
+        <span class="text">Years of Excellence</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Stats Section -->
+  <div class="about-wrapper">
+    <div class="about-stats" style="grid-column: span 2;">
+      <div class="stat-item">
+        <div class="stat-icon">
+          <i class="fas fa-pills"></i>
+        </div>
+        <div class="stat-number">50+</div>
+        <div class="stat-label">Quality Products</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-icon">
+          <i class="fas fa-map-marked-alt"></i>
+        </div>
+        <div class="stat-number">25+</div>
+        <div class="stat-label">States Covered</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-icon">
+          <i class="fas fa-handshake"></i>
+        </div>
+        <div class="stat-number">100+</div>
+        <div class="stat-label">Distribution Partners</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Scrolling Marquee Section -->
+<section class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-content">
+      <span>
+        Delivering Quality Healthcare Since 2011 &nbsp; • &nbsp; Innovation | Affordability | Trust &nbsp; • &nbsp;
+        Join Our Distribution Network Today &nbsp; • &nbsp; Your Health, Our Priority &nbsp; • &nbsp;
+        Delivering Quality Healthcare Since 2011 &nbsp; • &nbsp; Innovation | Affordability | Trust &nbsp; • &nbsp;
+        Join Our Distribution Network Today &nbsp; • &nbsp; Your Health, Our Priority
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced Products Section -->
+<section class="products-section-enhanced">
+  <div class="products-wrapper">
+
+    <!-- Section Header -->
+    <div class="products-header">
+      <div class="products-badge">
+        <i class="fas fa-leaf"></i> Our Products
+      </div>
+      <h2 class="products-title">Quality <span>Healthcare Products</span></h2>
+      <p class="products-subtitle">Discover our range of high-quality pharmaceutical products designed to improve health and wellness for poultry and livestock.</p>
+    </div>
+
+    <!-- Products Slider -->
+    <div class="products-swiper-container">
+      <div class="swiper products-swiper">
+        <div class="swiper-wrapper">
+
+          <!-- Product 1 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <span class="product-badge">Popular</span>
+                <img src="Bio Eggmin_page-0001.jpg" alt="Bio-Eggmin">
+                <div class="product-image-overlay">
+                  <a href="bio-eggmin.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-eggmin.html">Bio-Eggmin</a></h3>
+                <p>Bio-Eggmin is a cost-effective and complete blend of highly-bioavailable organic trace minerals to improve performance.</p>
+                <a href="bio-eggmin.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Bio Pro-Up_page-0001.jpg" alt="Bio Pro-Up">
+                <div class="product-image-overlay">
+                  <a href="bio-pro-up.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-pro-up.html">Bio Pro-Up</a></h3>
+                <p>Bio Pro-UP is a natural feed additive designed to increase egg production in laying birds.</p>
+                <a href="bio-pro-up.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <span class="product-badge">Best Seller</span>
+                <img src="BIO TYLON 10_page-0001.jpg" alt="Bio Tylon 10%">
+                <div class="product-image-overlay">
+                  <a href="bio-tylon-10.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-tylon-10.html">Bio Tylon 10%</a></h3>
+                <p>Bio Tylon 10% is a powerful feed additive used to prevent and control Chronic Respiratory Disease in poultry.</p>
+                <a href="bio-tylon-10.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Bio Tymogaurd 10_page-0001.jpg" alt="BIO TYMOGARD 10%">
+                <div class="product-image-overlay">
+                  <a href="bio-tymogard.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-tymogard.html">BIO TYMOGARD 10%</a></h3>
+                <p>BIO TYMOGARD 10% is a Tiamulin-based antibiotic premix for effective prevention and control of Mycoplasma infections.</p>
+                <a href="bio-tymogard.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Bio Vit - A_page-0001.jpg" alt="Bio Vit-A">
+                <div class="product-image-overlay">
+                  <a href="bio-vit-a.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-vit-a.html">Bio Vit-A</a></h3>
+                <p>Bio Vit-A is an essential liquid supplement that provides Vitamin A for chicks and adult birds to promote healthy growth.</p>
+                <a href="bio-vit-a.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Bio Vit - E_page-0001.jpg" alt="Bio Vit-E">
+                <div class="product-image-overlay">
+                  <a href="bio-vit-e.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-vit-e.html">Bio Vit-E</a></h3>
+                <p>Bio Vit-E is a liquid and powder feed supplement designed to enhance immunity, fertility, and egg quality.</p>
+                <a href="bio-vit-e.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <span class="product-badge">New</span>
+                <img src="Bio Vital_page-0001.jpg" alt="Bio-Vital">
+                <div class="product-image-overlay">
+                  <a href="bio-vital.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-vital.html">Bio-Vital</a></h3>
+                <p>Bio-Vital is a unique nutritional solution formulated to support underweight birds.</p>
+                <a href="bio-vital.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Bio Zigtox -P_page-0001.jpg" alt="Bio Zigtox-P">
+                <div class="product-image-overlay">
+                  <a href="bio-zigtox.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-zigtox.html">Bio Zigtox-P</a></h3>
+                <p>Bio Zigtox-P is a powerful herbal liver tonic designed to protect the liver from toxic damage.</p>
+                <a href="bio-zigtox.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="biofeplus.jpg" alt="BIO fe PLUS">
+                <div class="product-image-overlay">
+                  <a href="bio-fe-puls.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="bio-fe-puls.html">BIO fe PLUS</a></h3>
+                <p>BIO fe PLUS is a revolutionary hematinic iron tonic and supplement for vitamin deficiency.</p>
+                <a href="bio-fe-puls.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 10 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Biorid PFS_page-0001.jpg" alt="Biorid-PFS">
+                <div class="product-image-overlay">
+                  <a href="biorid-pfs.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="biorid-pfs.html">Biorid-PFS</a></h3>
+                <p>Biorid-PFS feed supplement helps maintain a disease-free state and delays the ageing process.</p>
+                <a href="biorid-pfs.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 11 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Calcitron Advance_page-0001.jpg" alt="Calcitron Advance">
+                <div class="product-image-overlay">
+                  <a href="calcitron.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="calcitron.html">Calcitron Advance</a></h3>
+                <p>Calcitron Advance is a specialty combination of calcium and trace minerals fortified with Vitamin D.</p>
+                <a href="calcitron.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 12 -->
+          <div class="swiper-slide">
+            <div class="product-card-enhanced">
+              <div class="product-image-wrapper">
+                <img src="Gut -O- Clix_page-0001.jpg" alt="Gut-o-Clix">
+                <div class="product-image-overlay">
+                  <a href="gut-o-clix.html" class="product-quick-view">Quick View</a>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3><a href="gut-o-clix.html">Gut-o-Clix</a></h3>
+                <p>Gut-o-Clix ensures hygiene by reduction of pathogen load and controls the pH of feed and water.</p>
+                <a href="gut-o-clix.html" class="product-btn">Read More <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Navigation Arrows -->
+      <div class="products-nav products-nav-prev">
+        <i class="fas fa-chevron-left"></i>
+      </div>
+      <div class="products-nav products-nav-next">
+        <i class="fas fa-chevron-right"></i>
+      </div>
+
+      <!-- Pagination -->
+      <div class="products-pagination"></div>
+    </div>
+
+    <!-- View All Button -->
+    <div class="products-view-all">
+      <a href="#" class="view-all-btn">View All Products <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="contact-section-enhanced">
+  <div class="contact-wrapper">
+
+    <!-- Contact Info Side -->
+    <div class="contact-info-side">
+      <h2>Let's Connect</h2>
+      <p>We're here to help with your business inquiries, distribution partnerships, or any questions about our products.</p>
+
+      <div class="contact-info-item">
+        <div class="icon-box">
+          <i class="fas fa-map-marker-alt"></i>
+        </div>
+        <div class="info-content">
+          <h4>Our Location</h4>
+          <p>89/2, Takshashila Habitat,<br>Sardar Patel Ring Road,<br>Ahmedabad, Gujarat-382415</p>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="icon-box">
+          <i class="fas fa-phone-alt"></i>
+        </div>
+        <div class="info-content">
+          <h4>Phone Number</h4>
+          <p>+91-9871863743</p>
+          <span>Mon - Sat: 9:00 AM - 9:00 PM</span>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="icon-box">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <div class="info-content">
+          <h4>Email Address</h4>
+          <p>bioclixchemicals@gmail.com</p>
+          <span>We reply within 24 hours</span>
+        </div>
+      </div>
+
+      <div class="contact-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Contact Form Side -->
+    <div class="contact-form-side">
+      <h3>Send us a Message</h3>
+      <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+
+      <form class="form-enhanced">
+        <div class="form-row-enhanced">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-row-enhanced">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="How can we help?" />
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="message">Your Message</label>
+          <textarea id="message" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn-enhanced">
+          Send Message <i class="fas fa-paper-plane"></i>
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer-section">
+  <!-- Footer Top - Newsletter -->
+  <div class="footer-top">
+    <div class="footer-top-container">
+      <!-- <div class="footer-cta">
+        <h3>Stay Updated with Bioclix</h3>
+        <p>Subscribe to our newsletter for latest products and updates</p>
+      </div>
+      <div class="footer-newsletter">
+        <input type="email" placeholder="Enter your email address" />
+        <button type="button">Subscribe</button>
+      </div> -->
+    </div>
+  </div>
+
+  <!-- Footer Main Content -->
+  <div class="footer-main">
+    <div class="footer-container">
+
+      <!-- Logo Column -->
+      <div class="footer-col logo-col">
+        <!-- <img src="./logo.png" alt="Bioclix Logo" class="footer-logo" /> -->
+         
+        <div class="footer-contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>89/2, Takshashila Habitat, Sardar Patel Ring Road, Ahmedabad, Gujarat-382415</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-phone-alt"></i>
+          <span>+91-9871863743</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fas fa-envelope"></i>
+          <span>bioclixchemicals@gmail.com</span>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="#">View Catalog</a></li>
+        </ul>
+      </div>
+
+      <!-- Products Column 1 -->
+      <div class="footer-col">
+        <h4>Our Products</h4>
+        <ul>
+          <li><a href="bio-eggmin.html">Bio-Eggmin</a></li>
+          <li><a href="biorid-pfs.html">Biorid-PFS</a></li>
+          <li><a href="gut-o-clix.html">Gut-O-Clix</a></li>
+          <li><a href="bio-vital.html">Bio-Vital</a></li>
+        </ul>
+      </div>
+
+      <!-- Products Column 2 -->
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="bio-tymogard.html">Bio Tymogard 10%</a></li>
+          <li><a href="bio-tylon-10.html">Bio Tylon 10%</a></li>
+          <li><a href="bio-vit-a.html">Bio Vit-A</a></li>
+          <li><a href="bio-vit-e.html">Bio Vit-E</a></li>
+        </ul>
+      </div>
+
+      <!-- Products Column 3 -->
+      <div class="footer-col">
+        <h4>More Products</h4>
+        <ul>
+          <li><a href="bio-fe-puls.html">Bio FE Plus</a></li>
+          <li><a href="bio-pro-up.html">Bio Pro-UP</a></li>
+          <li><a href="calcitron.html">Calcitron Advance</a></li>
+          <li><a href="bio-zigtox.html">Bio Zigtox-P</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-container">
+      <p>&copy; 2026 Bioclix Pharma. All Rights Reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+<script>
+var productsSwiper = new Swiper(".products-swiper", {
+  slidesPerView: 4,
+  spaceBetween: 30,
+  loop: true,
+  autoplay: {
+    delay: 4000,
+    disableOnInteraction: false,
+    pauseOnMouseEnter: true,
+  },
+  pagination: {
+    el: ".products-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".products-nav-next",
+    prevEl: ".products-nav-prev",
+  },
+  breakpoints: {
+    1200: { slidesPerView: 4, spaceBetween: 30 },
+    992: { slidesPerView: 3, spaceBetween: 25 },
+    768: { slidesPerView: 2, spaceBetween: 20 },
+    0: { slidesPerView: 1, spaceBetween: 15 }
+  }
+});
+</script>
+
+
+<!-- Header scroll effect script -->
+<script>
+window.addEventListener('scroll', function() {
+  const header = document.querySelector('.site-header');
+  if (window.scrollY > 50) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+});
+</script>
+</body>
+</html>
